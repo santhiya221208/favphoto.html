@@ -1,1 +1,1 @@
-# favphoto.html
+# gallery.html
